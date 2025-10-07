@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Kayıt - GroUp11</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header><h1>Kayıt Ol</h1></header>
+  <main>
+    <form id="signupForm">
+      <label>E-posta: <input type="email" id="email" required></label><br>
+      <label>Şifre: <input type="password" id="password" required></label><br>
+      <label>Cinsiyet:
+        <select id="gender">
+          <option value="male">Erkek</option>
+          <option value="female">Kadın</option>
+        </select>
+      </label><br>
+      <button type="submit">Kayıt Ol</button>
+    </form>
+    <div id="msg"></div>
+    <p><a href="/index.html">Geri</a></p>
+  </main>
+  <script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+{
+  "users": [
+    {
+      "id": "23e4ab16-7109-4b3b-a5e1-3cd89899674f",
+      "email": "kaan.kafkaf354535@gmail.com",
+      "password": "123456",
+      "gender": "male",
+      "isVerified": true,
+      "createdAt": "2025-09-17T13:18:12.730Z"
+    },
+    {
+      "id": "427075e2-51be-49a8-9f33-2dd5a8eebdb2",
+      "email": "kaan.kafkaf354535+1@gmail.com",
+      "password": "123456789",
+      "gender": "male",
+      "isVerified": false,
+      "verifyToken": "a5a6bdca-955b-4195-8ca0-71fc6476affb",
+      "createdAt": "2025-09-17T13:28:11.336Z"
+    },
+    {
+      "id": "7b243a05-c8c5-4f74-8670-53ce72d309be",
+      "email": "kaan.anbarci@protonmail.com",
+      "password": "123456789",
+      "gender": "male",
+      "isVerified": false,
+      "verifyToken": "316bce5a-70fd-4889-ac3d-4c789d8e2454",
+      "createdAt": "2025-09-17T13:33:01.807Z"
+    },
+    {
+      "id": "7840c92a-66e4-4dec-a37a-8bc108766a7a",
+      "email": "sansarkaan35@gmail.com",
+      "password": "123456789",
+      "gender": "male",
+      "isVerified": false,
+      "verifyToken": "fff4052b-ff5a-43d8-a608-793369da1be6",
+      "createdAt": "2025-09-17T14:25:05.755Z"
+    },
+    {
+      "id": "9568542e-9aed-4d98-8beb-9e9e5018b24c",
+      "email": "ka326159@gmail.com",
+      "password": "326159",
+      "gender": "male",
+      "isVerified": false,
+      "verifyToken": "3e20c108-fcc9-4362-af95-0d820771aab3",
+      "createdAt": "2025-09-19T12:22:58.412Z"
+    },
+    {
+      "id": "3d98f09f-92e8-4cec-affe-988a1cc8277a",
+      "email": "kaan.tubitak.toki@gmail.com",
+      "password": "326159",
+      "gender": "male",
+      "isVerified": false,
+      "verifyToken": "4598450e-96bb-4f5b-9b8d-151c3070e731",
+      "createdAt": "2025-09-19T12:42:13.844Z"
+    },
+    {
+      "id": "d3a9d35e-53cf-49b4-935b-42802fa75efa",
+      "email": "merictesla@gmail.com",
+      "password": "326159",
+      "gender": "male",
+      "isVerified": false,
+      "verifyToken": "0a739c0b-c305-4efc-8717-c2a4596e38f0",
+      "createdAt": "2025-09-19T12:49:51.012Z"
+    },
+    {
+      "id": "968dd39c-901b-43fc-b290-e4403fab17f0",
+      "email": "ykaan.sen@gmail.com",
+      "password": "123456789",
+      "gender": "male",
+      "isVerified": false,
+      "verifyToken": "1df45cd3-45d3-4174-86c3-b6d975518de3",
+      "createdAt": "2025-09-21T16:17:21.757Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-1",
+      "title": "GroUp11 Welcome Party",
+      "description": "Üniversite öğrencileri için hoş geldin etkinliği.",
+      "date": "2025-10-01T20:00:00Z",
+      "totalQuota": 100,
+      "availableMale": 39,
+      "availableFemale": 61,
+      "createdAt": "2025-09-17T13:18:12.728Z"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "3358c1bf-d6cf-412a-904d-04e1f4296d04",
+      "eventId": "event-1",
+      "userId": "23e4ab16-7109-4b3b-a5e1-3cd89899674f",
+      "buyerEmail": "kaan.kafkaf354535@gmail.com",
+      "buyerGender": "male",
+      "status": "invalid",
+      "qrPayload": "79db390b-eeec-4c5d-9e53-0a2013119162",
+      "createdAt": "2025-09-17T13:23:18.745Z"
+    },
+    {
+      "id": "e1b5e757-3444-460f-be33-33791153a6f4",
+      "eventId": "event-1",
+      "userId": "23e4ab16-7109-4b3b-a5e1-3cd89899674f",
+      "buyerEmail": "kaan.kafkaf354535@gmail.com",
+      "buyerGender": "male",
+      "status": "invalid",
+      "qrPayload": "0e972805-e797-43f3-9a4f-0f2ffcfce8b8",
+      "createdAt": "2025-09-17T14:25:45.994Z"
+    },
+    {
+      "id": "76aa869a-18ef-4ee0-b6af-8ab0dcc787df",
+      "eventId": "event-1",
+      "userId": "23e4ab16-7109-4b3b-a5e1-3cd89899674f",
+      "buyerEmail": "kaan.kafkaf354535@gmail.com",
+      "buyerGender": "male",
+      "status": "invalid",
+      "qrPayload": "b42dd260-ac38-47a9-9b44-d10f7dc24f6e",
+      "createdAt": "2025-09-19T12:44:20.180Z"
+    },
+    {
+      "id": "01384098-3dd4-49c4-a582-529613537f22",
+      "eventId": "event-1",
+      "userId": "23e4ab16-7109-4b3b-a5e1-3cd89899674f",
+      "buyerEmail": "kaan.kafkaf354535@gmail.com",
+      "buyerGender": "male",
+      "status": "invalid",
+      "qrPayload": "c8e120bd-1cc1-4223-88b8-46d258df0f42",
+      "createdAt": "2025-09-19T12:44:37.598Z"
+    },
+    {
+      "id": "cc5d5131-4162-41f8-9e90-173d4583f073",
+      "eventId": "event-1",
+      "userId": "23e4ab16-7109-4b3b-a5e1-3cd89899674f",
+      "buyerEmail": "kaan.kafkaf354535@gmail.com",
+      "buyerGender": "male",
+      "status": "active",
+      "qrPayload": "afa5d9ba-cd55-4793-a34c-a4b474f507f7",
+      "createdAt": "2025-09-19T12:53:36.829Z"
+    },
+    {
+      "id": "cc671683-9656-4d0d-a55c-a12b1ddc38df",
+      "eventId": "event-1",
+      "userId": "23e4ab16-7109-4b3b-a5e1-3cd89899674f",
+      "buyerEmail": "kaan.kafkaf354535@gmail.com",
+      "buyerGender": "male",
+      "status": "active",
+      "qrPayload": "8f020094-9fdc-440a-95ad-ba17f8c4071c",
+      "createdAt": "2025-09-19T12:59:05.103Z"
+    },
+    {
+      "id": "773c98b5-c783-4c6e-939a-39a3c31e32de",
+      "eventId": "event-1",
+      "userId": "23e4ab16-7109-4b3b-a5e1-3cd89899674f",
+      "buyerEmail": "kaan.kafkaf354535@gmail.com",
+      "buyerGender": "male",
+      "status": "active",
+      "qrPayload": "775c23db-88a4-4256-ba12-91ebeb64b98c",
+      "createdAt": "2025-09-19T12:59:10.646Z"
+    },
+    {
+      "id": "cfcdf58b-83fe-4f9e-8228-6dcf2ed2cc79",
+      "eventId": "event-1",
+      "userId": "23e4ab16-7109-4b3b-a5e1-3cd89899674f",
+      "buyerEmail": "kaan.kafkaf354535@gmail.com",
+      "buyerGender": "male",
+      "status": "used",
+      "qrPayload": "d03bb3c5-3959-4c38-b97c-89130bfb2b97",
+      "createdAt": "2025-09-19T13:34:07.182Z"
+    },
+    {
+      "id": "1dc19fc9-73bb-4c03-9b38-765269103813",
+      "eventId": "event-1",
+      "userId": "23e4ab16-7109-4b3b-a5e1-3cd89899674f",
+      "buyerEmail": "kaan.kafkaf354535@gmail.com",
+      "buyerGender": "male",
+      "status": "active",
+      "qrPayload": "920e7eb5-47bc-4e54-96a4-26df3924f7f7",
+      "createdAt": "2025-09-21T16:17:49.620Z"
+    },
+    {
+      "id": "7f49aa8e-5f69-4d22-b65d-d31ead9fc060",
+      "eventId": "event-1",
+      "userId": "23e4ab16-7109-4b3b-a5e1-3cd89899674f",
+      "buyerEmail": "kaan.kafkaf354535@gmail.com",
+      "buyerGender": "male",
+      "status": "used",
+      "qrPayload": "d438d37e-3d4f-48ba-8385-e476410cc157",
+      "createdAt": "2025-09-21T16:45:23.860Z"
+    },
+    {
+      "id": "b812196a-2032-4ecb-8b08-60604424ebb4",
+      "eventId": "event-1",
+      "userId": "23e4ab16-7109-4b3b-a5e1-3cd89899674f",
+      "buyerEmail": "kaan.kafkaf354535@gmail.com",
+      "buyerGender": "male",
+      "status": "active",
+      "qrPayload": "15c42926-ae28-4ded-9c1f-2177d2bdfde2",
+      "createdAt": "2025-09-21T16:46:46.905Z"
+    }
+  ]
+}

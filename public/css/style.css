@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+header { background: #222; color: #fff; padding: 10px; border-radius: 6px; }
+main { margin-top: 12px; }
+input, textarea, select { padding: 6px; margin: 6px 0; }
+button { padding: 8px 12px; margin: 6px 4px; }
+.event-card { border: 1px solid #ddd; padding: 8px; margin: 8px 0; border-radius: 6px; }
+.qr-img { max-width: 200px; display: block; margin-top: 8px; }
